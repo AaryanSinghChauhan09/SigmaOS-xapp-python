@@ -8,3 +8,11 @@ description = "SigmaOS xapp-python component inspired by Linux Mint / Omarchy / 
 [lib]
 name = "sigmaos_xapp_python"
 path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[[bin]]
+name = "sigmaos-xapp-python"
+path = "src/main.rs"
