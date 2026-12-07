@@ -89,15 +89,21 @@ impl PythonAppRegistry {
     }
 
     pub fn get(&self, name: &str) -> Result<&PythonApp, PythonAppError> {
-        self.apps.get(name).ok_or_else(|| PythonAppError::NotFound(name.to_string()))
+        self.apps
+            .get(name)
+            .ok_or_else(|| PythonAppError::NotFound(name.to_string()))
     }
 
     pub fn get_mut(&mut self, name: &str) -> Result<&mut PythonApp, PythonAppError> {
-        self.apps.get_mut(name).ok_or_else(|| PythonAppError::NotFound(name.to_string()))
+        self.apps
+            .get_mut(name)
+            .ok_or_else(|| PythonAppError::NotFound(name.to_string()))
     }
 
     pub fn remove(&mut self, name: &str) -> Result<PythonApp, PythonAppError> {
-        self.apps.remove(name).ok_or_else(|| PythonAppError::NotFound(name.to_string()))
+        self.apps
+            .remove(name)
+            .ok_or_else(|| PythonAppError::NotFound(name.to_string()))
     }
 
     pub fn names(&self) -> Vec<&str> {
@@ -120,14 +126,21 @@ mod tests {
     #[test]
     fn test_add_and_get_aaa() {
         let mut r = PythonAppRegistry::new();
-        r.add(PythonApp::new("tool", "/opt/tool/main.py").unwrap()).unwrap();
+        r.add(PythonApp::new("tool", "/opt/tool/main.py").unwrap())
+            .unwrap();
         assert_eq!(r.get("tool").unwrap().script, "/opt/tool/main.py");
     }
 
     #[test]
     fn test_empty_rejected_aaa() {
-        assert_eq!(PythonApp::new("", "/x.py").unwrap_err(), PythonAppError::EmptyName);
-        assert_eq!(PythonApp::new("a", "").unwrap_err(), PythonAppError::EmptyScript);
+        assert_eq!(
+            PythonApp::new("", "/x.py").unwrap_err(),
+            PythonAppError::EmptyName
+        );
+        assert_eq!(
+            PythonApp::new("a", "").unwrap_err(),
+            PythonAppError::EmptyScript
+        );
     }
 
     #[test]

@@ -13,7 +13,9 @@ fn state_path() -> PathBuf {
     let base = env::var_os("XDG_STATE_HOME")
         .map(PathBuf::from)
         .unwrap_or_else(|| {
-            let mut p = env::var_os("HOME").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("/tmp"));
+            let mut p = env::var_os("HOME")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| PathBuf::from("/tmp"));
             p.push(".local/state");
             p
         });
@@ -110,7 +112,10 @@ fn main() {
                 println!("name: {}", a.name);
                 println!("script: {}", a.script);
                 println!("venv: {}", a.venv.as_deref().unwrap_or("(none)"));
-                println!("interpreter: {}", a.interpreter.as_deref().unwrap_or("python3"));
+                println!(
+                    "interpreter: {}",
+                    a.interpreter.as_deref().unwrap_or("python3")
+                );
                 println!("args: {}", a.args.join(" "));
             }
             "launch" => {
