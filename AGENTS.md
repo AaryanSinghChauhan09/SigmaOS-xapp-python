@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-SigmaOS-xapp-python
+# AGENTS.md — SigmaOS-xapp-python
 
 Machine-readable rules for AI agents working in this repository.
 
