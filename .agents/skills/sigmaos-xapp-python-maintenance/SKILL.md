@@ -1,6 +1,6 @@
 ---
 name: sigmaos-xapp-python-maintenance
-description: Maintain SigmaOS-xapp-python (system): Python bindings for XApp
+description: "Maintain SigmaOS-xapp-python (system): Python bindings for XApp"
 ---
 
 # SigmaOS-xapp-python Maintenance & Parity Skill
