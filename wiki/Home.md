@@ -4,7 +4,7 @@ Python bindings for XApp
 
 ## Overview
 
-`SigmaOS-xapp-python` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-xapp-python` — Python bindings for XApp. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
