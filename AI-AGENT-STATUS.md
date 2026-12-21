@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-xapp-python
 - **Description:** Python bindings for XApp
-- **Implementation:** Rust crate — 2 source file(s), ~320 LOC
+- **Implementation:** Rust — 3 source file(s), ~330 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(readme): regenerate with extracted CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
