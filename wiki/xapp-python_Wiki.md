@@ -4,7 +4,7 @@ Python bindings for XApp
 
 ## Component contract
 
-- **Provides:** xapp-python-bindings, desktop-service-python-api, xapp-module
+- **Provides:** `xapp-python-bindings`, `desktop-service-python-api`, `xapp-module`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
