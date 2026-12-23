@@ -4,6 +4,7 @@ tier = 3
 stability = "beta"
 language = "rust"
 description = "Python bindings for XApp"
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/linuxmint/python3-xapp"]
 
 [contract]
